@@ -175,17 +175,6 @@ The tests cover routes, source isolation, grounding rules, fallback responses,
 conversation behavior, transcription wiring, model attribution and frontend
 integration.
 
-## Deployment
-
-[`render.yaml`](render.yaml) defines the Render service, health check, Python
-runtime, faster-whisper model download and production start command. The
-following secrets must be configured in the Render dashboard:
-
-```text
-LLM_API_URL=<OpenAI-compatible chat-completions URL>
-LLM_API_KEY=<private provider token>
-```
-
 ## Project structure
 
 ```text
