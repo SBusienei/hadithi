@@ -2,7 +2,8 @@
 
 **Immersive, source-grounded conversations with cultural legends.**
 
-[Try Hadithi in production](https://hadithi-zciw.onrender.com/portal) ·
+[View Demo on Youtube](https://youtu.be/_mwkVZj3IVQ?si=7hARC8IuJK62S4_4)
+<!-- [Try Hadithi in production](https://hadithi-zciw.onrender.com/portal) · -->
 [Read the DEV article](https://dev.to/sbusienei/hadithi-speak-with-your-cultural-legends-eg-la-llorona-and-luanda-magere-50ad) ·
 [View the source on GitHub](https://github.com/SBusienei/hadithi)
 
