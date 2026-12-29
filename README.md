@@ -2,6 +2,8 @@
 
 **Immersive, source-grounded conversations with cultural legends.**
 
+![Luanda Magere in the Kano Plains beside the source-grounded conversation panel](docs/assets/luanda-magere-character-conversation.png)
+
 [View Demo on Youtube](https://youtu.be/_mwkVZj3IVQ?si=7hARC8IuJK62S4_4)
 <!-- [Try Hadithi in production](https://hadithi-zciw.onrender.com/portal) · -->
 [Read the DEV article](https://dev.to/sbusienei/hadithi-speak-with-your-cultural-legends-eg-la-llorona-and-luanda-magere-50ad) ·
